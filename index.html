@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vedant Arvind Agalave | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:fixed;
+    width:100%;
+    background:rgba(15,23,42,0.9);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h1{
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:100vh;
+    padding:0 10%;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h2{
+    font-size:40px;
+}
+
+.hero-text h3{
+    color:#38bdf8;
+    margin:10px 0;
+}
+
+.hero-text p{
+    margin:15px 0;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+.hero img{
+    width:300px;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+}
+
+/* SECTION */
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+/* SKILLS */
+.skill{
+    margin-bottom:20px;
+}
+
+.skill-bar{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.skill-fill{
+    height:10px;
+    background:#38bdf8;
+}
+
+/* PROJECTS */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    display:inline-block;
+    margin:10px;
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Vedant</h1>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div class="hero-text">
+        <h2>Hi, I'm <span style="color:#38bdf8;">Vedant Arvind Agalave</span></h2>
+        <h3>Computer Engineering Student (AI)</h3>
+        <p>
+            A Computer Science (AI) student passionate about building intelligent and scalable solutions.
+            Skilled in Java, Python, HTML, CSS, JavaScript, and React JS.
+            Focused on innovation, problem-solving, and continuous growth.
+        </p>
+        <a href="#" class="btn">Download Resume</a>
+    </div>
+    <img src="vedant image.jpeg" alt="Vedant">
+</div>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        <p>Java</p>
+        <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Python</p>
+        <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>HTML/CSS</p>
+        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript / React</p>
+        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Drumstick Project</h3>
+            <p>Interactive project demonstrating event handling and sound control using JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Chess Game</h3>
+            <p>Developed logic-based chess game implementing rules and structured programming concepts.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Tic Tac Toe</h3>
+            <p>Classic two-player game built using Java/Python with proper game logic.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Chrome Extension - Don't Disturb</h3>
+            <p>Created browser extension to block distractions and improve productivity.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: vedantagalave848@gmail.com</p>
+    <a href="https://github.com/VedantAgalave" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/vedant-agalave-568a19380/" target="_blank">LinkedIn</a>
+</section>
+
+<footer>
+    © 2026 Vedant Arvind Agalave | All Rights Reserved
+</footer>
+
+</body>
+</html>
